@@ -2,6 +2,7 @@
 
 ## 프로젝트
 - [프로젝트 소개]()
+- [일정](https://github.com/woowa-techcamp-2021/cashbook-8/)
 
 ## 규칙
 - [Ground Rule]()
