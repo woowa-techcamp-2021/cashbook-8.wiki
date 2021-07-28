@@ -5,6 +5,10 @@ user
 -
 id int PK
 token varchar
+email varchar unique
+name varchar
+avatar_url varchar
+
 
 category
 -
