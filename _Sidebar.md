@@ -5,6 +5,7 @@
 - [일정](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/%EC%9D%BC%EC%A0%95)
 - [요구사항 분석](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
 - [ERD](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/ERD)
+- [API 명세서](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 규칙
 - [Life Rule](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/Life-Rule)
