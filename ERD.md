@@ -4,7 +4,7 @@
 user
 -
 id int PK
-token varchar
+access_token varchar
 email varchar unique
 name varchar
 avatar_url varchar
