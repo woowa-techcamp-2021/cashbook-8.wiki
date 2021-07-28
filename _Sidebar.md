@@ -12,3 +12,6 @@
 - [Git Convention](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/Git-Convention)
 
 ## 스크럼
+- [0726](https://github.com/woowa-techcamp-2021/cashbook-7/wiki/0726-Daily-Scrum)
+- [0727](https://github.com/woowa-techcamp-2021/cashbook-7/wiki/0727-Scrum-Meeting)
+- [0728](https://github.com/woowa-techcamp-2021/cashbook-7/wiki/0728-Scrum-meeting)
