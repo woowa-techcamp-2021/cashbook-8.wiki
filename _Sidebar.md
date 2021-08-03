@@ -17,3 +17,5 @@
 - [0728](https://github.com/woowa-techcamp-2021/cashbook-7/wiki/0728-Scrum-meeting)
 - [0729](https://github.com/woowa-techcamp-2021/cashbook-7/wiki/0729-Scrum-Meeting)
 - [0730](https://github.com/woowa-techcamp-2021/cashbook-7/wiki/0730-Scrum-Meeting)
+- [0802](https://github.com/woowa-techcamp-2021/cashbook-5/wiki/0802)
+- [0803](https://github.com/woowa-techcamp-2021/cashbook-5/wiki/0803)
