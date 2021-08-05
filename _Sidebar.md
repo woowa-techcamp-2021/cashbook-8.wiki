@@ -20,4 +20,4 @@
 - [0802](https://github.com/woowa-techcamp-2021/cashbook-5/wiki/0802)
 - [0803](https://github.com/woowa-techcamp-2021/cashbook-5/wiki/0803)
 - [0804](https://github.com/woowa-techcamp-2021/cashbook-5/wiki/0804)
-- [0804](https://github.com/woowa-techcamp-2021/cashbook-5/wiki/0805)
+- [0805](https://github.com/woowa-techcamp-2021/cashbook-5/wiki/0805)
