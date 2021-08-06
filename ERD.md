@@ -1,4 +1,5 @@
-![](https://user-images.githubusercontent.com/40158029/127250441-a9628b6b-35d7-4705-8443-15368efddfe3.png)
+<img width="681" alt="스크린샷 2021-08-06 오전 10 16 14" src="https://user-images.githubusercontent.com/40158029/128441241-01443300-b268-4b51-9aa9-b459236ca623.png">
+
 
 ```
 user
