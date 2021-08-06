@@ -1,7 +1,6 @@
 ## [Home](https://github.com/woowa-techcamp-2021/cashbook-8/wiki)
 
 ## 프로젝트
-- [프로젝트 소개]()
 - [Backend 구조](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
 - [Frontend 구조]()
 - [ERD](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/ERD)
