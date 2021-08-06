@@ -30,5 +30,6 @@ user_id int FK >- user.id
 payment_id int FK >- payment.id
 price int
 type enum
+content varchar
 created_at datetime
 ```
