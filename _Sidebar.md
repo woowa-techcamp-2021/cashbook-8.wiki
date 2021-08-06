@@ -2,7 +2,7 @@
 
 ## 프로젝트
 - [Backend 구조](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
-- [Frontend 구조](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
+- [Frontend 구조](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
 - [ERD](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/ERD)
 - [API 명세서](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [일정](https://github.com/woowa-techcamp-2021/cashbook-8/wiki/%EC%9D%BC%EC%A0%95)
